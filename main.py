@@ -3,7 +3,7 @@
 import os
 
 TEXT = """Warm-dark, cold-floral Good Girl: 100g, 22% aromatics, 8-hour wear.
-Cosmetic oils only, these notes only; each must pass its IFRA Cat 4 limit at these grams. Top: almond 3g, coffee 2g. Bright heart: tuberose 6g, jasmine sambac 5g. Base: tonka bean 2g, cacao 2g, vanilla 2g. Perfumer's alcohol 78g.
+Cosmetic oils only, these notes only; each must pass its IFRA Cat 4 limit at these grams. Top: almond 3g, coffee 2g. Heart: tuberose 6g, jasmine sambac 5g. Base: tonka bean 2g, cacao 2g, vanilla 2g. Perfumer's alcohol 78g.
 1. Dark jar: tonka, cacao, vanilla, coffee, 39g alcohol. Stand in warm tap water 10 min, never near flame, roll clear, cool fully.
 2. Cold jar: tuberose, jasmine, almond, 39g alcohol, kept cool so the heart never cooks. Pour cold into dark, roll 1 min.
 Cure 28 days dark; roll daily week 1. Blotter day 7, 14, 28: coffee bites, wait 7 days; florals faint, next batch move 1g vanilla to jasmine. Cloudy: chill, coffee-filter.
